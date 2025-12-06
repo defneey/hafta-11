@@ -1,0 +1,24 @@
+SELECT        SUM(sut_tutar) AS Expr1
+FROM            alinan_sut
+WHERE        (musteri_kodu = 202)
+
+
+SELECT        sut_id, musteri_kodu, sut_fiyat, sut_lt, sut_tutar, tarih
+FROM            alinan_sut
+WHERE        (musteri_kodu = 202)
+
+
+SELECT SUM (sut_lt)*40 AS guncel_fiyat
+FROM alinan_sut
+
+SELECT SUM (urun_tutar) AS Expr1
+FROM verilen_urun
+WHERE (mustseri_kodu=202)
+
+SELECT SUM (verilen_para) AS Expr1
+FROM para
+WHERE  (musteri_kodu=202)
+
+
+
+
